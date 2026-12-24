@@ -12,4 +12,3 @@
 MVP: một cơ sở, nhập qua web app, chưa có ngưỡng cảnh báo. Thiết kế sẵn phạm vi cơ sở để mở rộng.
 
 Phân tích, phản biện và các điểm cần chốt: [analytics.md](analytics.md).
-
