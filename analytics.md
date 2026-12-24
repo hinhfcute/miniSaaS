@@ -133,4 +133,3 @@ Kiểm thử nghiệm thu:
 4. Thời điểm kích hoạt gói, thời điểm trừ buổi, quy tắc hủy/no-show và điều kiện xác nhận đơn bán.
 
 Đề xuất mặc định để dựng prototype: Supabase; code giảm giá không cộng dồn; số liệu tiền cập nhật khi xác nhận khoản thu; một cơ sở mặc định. Đây là đề xuất, chưa phải quyết định đã duyệt. Mục “7.” trong phản hồi người dùng chưa có nội dung, không suy diễn thêm yêu cầu.
-
