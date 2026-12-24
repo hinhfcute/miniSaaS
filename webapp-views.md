@@ -26,4 +26,3 @@
 - Cần chốt điều kiện tham gia tập thử, cách tính công ca thử và nguồn khách tự mang về. Giữ các quy tắc khóa kỳ, quyền và hoàn tiền trong workflow-dev.md.
 
 Bản HTML minh họa cách xem số liệu và mở chi tiết bằng dữ liệu giả. Các nghiệp vụ ghi, phân quyền và kết nối dữ liệu nằm trong đặc tả.
-
