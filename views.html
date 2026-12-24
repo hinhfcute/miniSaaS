@@ -136,4 +136,3 @@ if(i==5)db.promo=v;save('Cấu hình '+(v.code||v.name))})}
 function adjust(){let o=sub==1?db.rates:db.funds;popup('Chỉnh thông số',grid(...Object.entries(o).map(([k,v],i)=>field(sub==1?rateNames[i]:k,'v'+i,v,'number','required min=0 step=any'))),v=>{if(sub==2)check(sum(Object.values(v),Number)<=100,'Tổng vượt 100%');Object.keys(o).forEach((k,i)=>o[k]=+v['v'+i]);save('Cấu hình '+JSON.stringify(o))})}
 render()
 </script></html>
-
