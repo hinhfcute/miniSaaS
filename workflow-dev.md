@@ -108,4 +108,3 @@ Dev có thể dựng giao diện, schema và luồng draft trước; chưa bật
 ## Màn hình web app
 
 Xem [thiết kế màn hình và đối chiếu bảng mẫu](webapp-views.md) và [bản xem thử](views.html).
-
