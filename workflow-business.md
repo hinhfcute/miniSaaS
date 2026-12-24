@@ -44,4 +44,3 @@ Quyền tạo/áp dụng code; điều kiện kích hoạt gói; cách trừ bu�
 ## Màn hình web app
 
 Xem [thiết kế màn hình và đối chiếu bảng mẫu](webapp-views.md) và [bản xem thử](views.html).
-
